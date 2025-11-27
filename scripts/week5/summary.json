@@ -1,0 +1,23 @@
+{
+  "timestamp": "2025-11-27T21:36:12.264Z",
+  "test": "mixed-workload-test",
+  "metrics": {
+    "product_list_duration": {
+      "p50": 8.894,
+      "p95": 37.760600000000004,
+      "p99": 117.46683999999996,
+      "avg": 14.579297635438436,
+      "max": 638.52
+    },
+    "http_reqs": {
+      "count": 41522,
+      "rate": 230.61402068819154
+    },
+    "errors": {
+      "rate": 0
+    },
+    "slo_violations": {
+      "rate": 0.0004190362167015863
+    }
+  }
+}
